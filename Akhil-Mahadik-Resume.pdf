@@ -29,7 +29,7 @@ endobj
 /URI (mailto\072akhilmahadik10b\100gmail\056com)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 185.129008 729 308.056936 741.2 ]
+/Rect [ 185.129008 738 308.056936 750.2 ]
 /Subtype /Link
 /Type /Annot
 >> <<
@@ -39,7 +39,7 @@ endobj
 /URI (https\072\057\057github\056com\057akhi499)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 326.589258 729 355.854493 741.2 ]
+/Rect [ 326.589258 738 355.854493 750.2 ]
 /Subtype /Link
 /Type /Annot
 >> <<
@@ -49,7 +49,7 @@ endobj
 /URI (https\072\057\057www\056linkedin\056com\057in\057akhil\055mahadik\05561ba992b5\057)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 374.386815 729 409.374608 741.2 ]
+/Rect [ 374.386815 738 409.374608 750.2 ]
 /Subtype /Link
 /Type /Annot
 >> <<
@@ -59,7 +59,7 @@ endobj
 /URI (https\072\057\057github\056com\057akhi499\057RBI\055Compliance\055Swarm)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 376.1282 569.25 405.1708 581.15 ]
+/Rect [ 376.1282 521.218772 405.1708 532.606855 ]
 /Subtype /Link
 /Type /Annot
 >> <<
@@ -69,7 +69,7 @@ endobj
 /URI (https\072\057\057github\056com\057akhi499\057relayguard)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 310.4022 495.5 339.4448 507.4 ]
+/Rect [ 310.4022 450.641362 339.4448 462.029446 ]
 /Subtype /Link
 /Type /Annot
 >> <<
@@ -79,7 +79,7 @@ endobj
 /URI (https\072\057\057github\056com\057akhi499\057DAV\055Pharmacovigilance)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 401.4793 407.1 430.5219 419 ]
+/Rect [ 401.4793 366.044168 430.5219 377.432252 ]
 /Subtype /Link
 /Type /Annot
 >> <<
@@ -89,7 +89,7 @@ endobj
 /URI (https\072\057\057github\056com\057akhi499\057Scaler\055Final)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 372.5488 318.7 401.5914 330.6 ]
+/Rect [ 372.5488 281.446975 401.5914 292.835059 ]
 /Subtype /Link
 /Type /Annot
 >> <<
@@ -99,14 +99,14 @@ endobj
 /URI (https\072\057\057github\056com\057akhi499\057NLP\055Project)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 290.1962 244.95 319.2388 256.85 ]
+/Rect [ 290.1962 210.869565 319.2388 222.257649 ]
 /Subtype /Link
 /Type /Annot
->> 20 0 R ]
-/Contents 5 0 R
+>> 5 0 R ]
+/Contents 6 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
-/Font 6 0 R
+/Font 7 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -118,332 +118,878 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 14643
+/Type /Annot
+/Subtype /Link
+/Rect [ 427.90693 738 500.143647 750.2 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057akhi499\056github\056io\057)
 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 244.5 747 Tm /F2+0 20.5 Tf 24.6 TL (Akhil Mahadik) Tj T* ET
-.07451 .094118 .12549 rg
-q
-.07451 .094118 .12549 rg BT 1 0 0 1 111.8564 731 Tm /F3+0 10.2 Tf 12.24 TL (Mumbai, MH) Tj T* ET
-.219608 .27451 .329412 rg BT 1 0 0 1 166.5967 731 Tm /F3+0 10.2 Tf 12.24 TL (   |   ) Tj T* ET
-.070588 .364706 .568627 rg BT 1 0 0 1 185.1290 731 Tm /F3+0 10.2 Tf 12.24 TL (akhilmahadik10b@gmail.com) Tj T* ET
-.070588 .364706 .568627 RG .35 w n 185.1290 729.4 m 308.0569 729.4 l S
-.219608 .27451 .329412 rg BT 1 0 0 1 308.0569 731 Tm /F3+0 10.2 Tf 12.24 TL (   |   ) Tj T* ET
-.070588 .364706 .568627 rg BT 1 0 0 1 326.5893 731 Tm /F3+0 10.2 Tf 12.24 TL (GitHub) Tj T* ET
-.070588 .364706 .568627 RG .35 w n 326.5893 729.4 m 355.8545 729.4 l S
-.219608 .27451 .329412 rg BT 1 0 0 1 355.8545 731 Tm /F3+0 10.2 Tf 12.24 TL (   |   ) Tj T* ET
-.070588 .364706 .568627 rg BT 1 0 0 1 374.3868 731 Tm /F3+0 10.2 Tf 12.24 TL (LinkedIn) Tj T* ET
-.070588 .364706 .568627 RG .35 w n 374.3868 729.4 m 409.3746 729.4 l S
-.219608 .27451 .329412 rg BT 1 0 0 1 409.3746 731 Tm /F3+0 10.2 Tf 12.24 TL (   |   ) Tj T* ET
-.070588 .364706 .568627 rg BT 1 0 0 1 427.9069 731 Tm /F3+0 10.2 Tf 12.24 TL (akhi499.github.io) Tj T* ET
-.070588 .364706 .568627 RG .35 w n 427.9069 729.4 m 500.1436 729.4 l S
-Q
-BT 1 0 0 1 36 708 Tm /F2+0 12.1 Tf 14.52 TL (Education) Tj T* ET
-.266667 .341176 .403922 RG
-.6 w
-n 36 705 m 576 705 l S
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 692 Tm /F2+0 10.8 Tf 12.96 TL (Vidyalankar Institute of Technology) Tj T* ET
-.219608 .27451 .329412 rg
-BT 1 0 0 1 195.4582 692 Tm /F3+0 9.9 Tf 11.88 TL (  |  Mumbai, MH) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 486.9431 692 Tm /F4+0 10.25 Tf 12.3 TL (Aug 2023 - May 2027) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 677.85 Tm /F3+0 10.55 Tf 12.66 TL (B.Tech in Information Technology  |  Minor in Artificial Intelligence  |  ) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 335.9384 677.85 Tm /F2+0 10.55 Tf 12.66 TL (GPA 9.74/10.0) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 655.7 Tm /F2+0 12.1 Tf 14.52 TL (Work Experience) Tj T* ET
-.266667 .341176 .403922 RG
-.6 w
-n 36 652.7 m 576 652.7 l S
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 639.7 Tm /F2+0 10.8 Tf 12.96 TL (AI Research Intern) Tj T* ET
-.219608 .27451 .329412 rg
-BT 1 0 0 1 118.5451 639.7 Tm /F3+0 9.9 Tf 11.88 TL (  |  Titanium Solutions Ltd., Remote) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 491.6927 639.7 Tm /F4+0 10.25 Tf 12.3 TL (Dec 2025 - Feb 2026) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 628.75 m
-44.35 629.4956 43.74558 630.1 43 630.1 c
-42.25442 630.1 41.65 629.4956 41.65 628.75 c
-41.65 628.0044 42.25442 627.4 43 627.4 c
-43.74558 627.4 44.35 628.0044 44.35 628.75 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 625.55 Tm /F3+0 10.55 Tf 12.66 TL (Benchmarked Perplexity, Manus and Copilot on summarizing documents and generating presentations.) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 614.1 m
-44.35 614.8456 43.74558 615.45 43 615.45 c
-42.25442 615.45 41.65 614.8456 41.65 614.1 c
-41.65 613.3544 42.25442 612.75 43 612.75 c
-43.74558 612.75 44.35 613.3544 44.35 614.1 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 610.9 Tm /F3+0 10.55 Tf 12.66 TL (Compared accuracy and efficiency across tools and recommended options to leadership for client deliverables.) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 587.25 Tm /F2+0 12.1 Tf 14.52 TL (Projects) Tj T* ET
-.266667 .341176 .403922 RG
-.6 w
-n 36 584.25 m 576 584.25 l S
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 571.25 Tm /F2+0 10.8 Tf 12.96 TL (RBI Compliance Swarm) Tj T* ET
-.219608 .27451 .329412 rg
-BT 1 0 0 1 139.4965 571.25 Tm /F3+0 9.9 Tf 11.88 TL (  |  Python, Mistral, LlamaIndex, ChromaDB, FastAPI, Jira) Tj T* ET
-.070588 .364706 .568627 rg
-BT 1 0 0 1 376.1282 571.25 Tm /F2+0 9.9 Tf 11.88 TL (GitHub) Tj T* ET
-.070588 .364706 .568627 RG
-.35 w
-n 376.1282 569.65 m 405.1708 569.65 l S
-.07451 .094118 .12549 rg
-BT 1 0 0 1 555.2197 571.25 Tm /F4+0 10.25 Tf 12.3 TL (2025) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 560.3 m
-44.35 561.0456 43.74558 561.65 43 561.65 c
-42.25442 561.65 41.65 561.0456 41.65 560.3 c
-41.65 559.5544 42.25442 558.95 43 558.95 c
-43.74558 558.95 44.35 559.5544 44.35 560.3 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 557.1 Tm /F3+0 10.55 Tf 12.66 TL (Built a four-agent workflow that collects RBI circulars, retrieves relevant passages from internal policy PDFs and checks) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 543.95 Tm /F3+0 10.55 Tf 12.66 TL (for compliance gaps.) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 532.5 m
-44.35 533.2456 43.74558 533.85 43 533.85 c
-42.25442 533.85 41.65 533.2456 41.65 532.5 c
-41.65 531.7544 42.25442 531.15 43 531.15 c
-43.74558 531.15 44.35 531.7544 44.35 532.5 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 529.3 Tm /F3+0 10.55 Tf 12.66 TL (Prompted Mistral to return structured JSON with each gap and its source filename. Scored findings by risk and used the) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 516.15 Tm /F3+0 10.55 Tf 12.66 TL (Jira API to create tickets listing affected departments.) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 497.5 Tm /F2+0 10.8 Tf 12.96 TL (Relayguard) Tj T* ET
-.219608 .27451 .329412 rg
-BT 1 0 0 1 86.49844 497.5 Tm /F3+0 9.9 Tf 11.88 TL (  |  Python, FastAPI, Redis, PostgreSQL, React, Docker) Tj T* ET
-.070588 .364706 .568627 rg
-BT 1 0 0 1 310.4022 497.5 Tm /F2+0 9.9 Tf 11.88 TL (GitHub) Tj T* ET
-.070588 .364706 .568627 RG
-.35 w
-n 310.4022 495.9 m 339.4448 495.9 l S
-.07451 .094118 .12549 rg
-BT 1 0 0 1 555.2197 497.5 Tm /F4+0 10.25 Tf 12.3 TL (2026) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 486.55 m
-44.35 487.2956 43.74558 487.9 43 487.9 c
-42.25442 487.9 41.65 487.2956 41.65 486.55 c
-41.65 485.8044 42.25442 485.2 43 485.2 c
-43.74558 485.2 44.35 485.8044 44.35 486.55 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 483.35 Tm /F3+0 10.55 Tf 12.66 TL (Built a self-hosted LLM gateway that checks and reserves funds in one Redis operation. Added automatic model fallback) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 470.2 Tm /F3+0 10.55 Tf 12.66 TL (for streaming requests and a dashboard to track token usage, latency and cost.) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 458.75 m
-44.35 459.4956 43.74558 460.1 43 460.1 c
-42.25442 460.1 41.65 459.4956 41.65 458.75 c
-41.65 458.0044 42.25442 457.4 43 457.4 c
-43.74558 457.4 44.35 458.0044 44.35 458.75 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 455.55 Tm /F3+0 10.55 Tf 12.66 TL (Tested 50 concurrent mock requests at $0.002 each against a $0.01 cap. Exactly 5 succeeded and 45 were blocked. All 50) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 442.4 Tm /F3+0 10.55 Tf 12.66 TL (outcomes matched PostgreSQL logs, and Redis recorded $0.01 in spend.) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 430.95 m
-44.35 431.6956 43.74558 432.3 43 432.3 c
-42.25442 432.3 41.65 431.6956 41.65 430.95 c
-41.65 430.2044 42.25442 429.6 43 429.6 c
-43.74558 429.6 44.35 430.2044 44.35 430.95 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 427.75 Tm /F3+0 10.55 Tf 12.66 TL (Verified that replaying a request after a Redis restart caused no duplicate charge. All 43 backend tests passed.) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 409.1 Tm /F2+0 10.8 Tf 12.96 TL (Pharmacovigilance Signal Detection Workbench) Tj T* ET
-.219608 .27451 .329412 rg
-BT 1 0 0 1 250.3125 409.1 Tm /F3+0 9.9 Tf 11.88 TL (  |  DuckDB, SapBERT, RAG, FastAPI) Tj T* ET
-.070588 .364706 .568627 rg
-BT 1 0 0 1 401.4793 409.1 Tm /F2+0 9.9 Tf 11.88 TL (GitHub) Tj T* ET
-.070588 .364706 .568627 RG
-.35 w
-n 401.4793 407.5 m 430.5219 407.5 l S
-.07451 .094118 .12549 rg
-BT 1 0 0 1 555.2197 409.1 Tm /F4+0 10.25 Tf 12.3 TL (2026) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 398.15 m
-44.35 398.8956 43.74558 399.5 43 399.5 c
-42.25442 399.5 41.65 398.8956 41.65 398.15 c
-41.65 397.4044 42.25442 396.8 43 396.8 c
-43.74558 396.8 44.35 397.4044 44.35 398.15 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 394.95 Tm /F3+0 10.55 Tf 12.66 TL (Analyzed 392,729 FDA adverse event cases and tested 241,675 drug-reaction pairs. Verified a known safety signal for) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 381.8 Tm /F3+0 10.55 Tf 12.66 TL (metformin and lactic acidosis \(reporting odds ratio of 271.5\).) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 370.35 m
-44.35 371.0956 43.74558 371.7 43 371.7 c
-42.25442 371.7 41.65 371.0956 41.65 370.35 c
-41.65 369.6044 42.25442 369 43 369 c
-43.74558 369 44.35 369.6044 44.35 370.35 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 367.15 Tm /F3+0 10.55 Tf 12.66 TL (Built a RAG pipeline citing FDA labels and PubMed. On templated questions, label retrieval reached 81.2% top-1 and) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 354 Tm /F3+0 10.55 Tf 12.66 TL (94.6% top-5 accuracy. Detecting insufficient evidence reached 92.5% balanced accuracy.) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 342.55 m
-44.35 343.2956 43.74558 343.9 43 343.9 c
-42.25442 343.9 41.65 343.2956 41.65 342.55 c
-41.65 341.8044 42.25442 341.2 43 341.2 c
-43.74558 341.2 44.35 341.8044 44.35 342.55 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 339.35 Tm /F3+0 10.55 Tf 12.66 TL (Rejected a reranker after it reduced top-1 retrieval accuracy from 65.1% to 52.0% on the development set.) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 320.7 Tm /F2+0 10.8 Tf 12.96 TL (ZombieShieldEnv) Tj T* ET
-.219608 .27451 .329412 rg
-BT 1 0 0 1 113.2506 320.7 Tm /F3+0 9.9 Tf 11.88 TL (  |  Python, OpenEnv, Qwen2.5-3B, PPO, LoRA, Gradio, Docker) Tj T* ET
-.070588 .364706 .568627 rg
-BT 1 0 0 1 372.5488 320.7 Tm /F2+0 9.9 Tf 11.88 TL (GitHub) Tj T* ET
-.070588 .364706 .568627 RG
-.35 w
-n 372.5488 319.1 m 401.5914 319.1 l S
-.07451 .094118 .12549 rg
-BT 1 0 0 1 555.2197 320.7 Tm /F4+0 10.25 Tf 12.3 TL (2025) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 309.75 m
-44.35 310.4956 43.74558 311.1 43 311.1 c
-42.25442 311.1 41.65 310.4956 41.65 309.75 c
-41.65 309.0044 42.25442 308.4 43 308.4 c
-43.74558 308.4 44.35 309.0044 44.35 309.75 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 306.55 Tm /F3+0 10.55 Tf 12.66 TL (Designed a training environment for LLM agents to identify and mitigate obsolete APIs. Defined rewards for scanning,) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 293.4 Tm /F3+0 10.55 Tf 12.66 TL (classifying, testing, blocking and escalating issues, with checks against reward gaming.) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 281.95 m
-44.35 282.6956 43.74558 283.3 43 283.3 c
-42.25442 283.3 41.65 282.6956 41.65 281.95 c
-41.65 281.2044 42.25442 280.6 43 280.6 c
-43.74558 280.6 44.35 281.2044 44.35 281.95 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 278.75 Tm /F3+0 10.55 Tf 12.66 TL (Fine-tuned Qwen2.5-3B-Instruct on one GPU using PPO and LoRA. Mean reward rose by 26 points and F1 by 0.087 over) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 265.6 Tm /F3+0 10.55 Tf 12.66 TL (the pretrained baseline. Deployed the demo to Hugging Face Spaces.) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 246.95 Tm /F2+0 10.8 Tf 12.96 TL (MarathiSense) Tj T* ET
-.219608 .27451 .329412 rg
-BT 1 0 0 1 98.21602 246.95 Tm /F3+0 9.9 Tf 11.88 TL (  |  Python, PyTorch, MuRIL, XLM-R, Streamlit) Tj T* ET
-.070588 .364706 .568627 rg
-BT 1 0 0 1 290.1962 246.95 Tm /F2+0 9.9 Tf 11.88 TL (GitHub) Tj T* ET
-.070588 .364706 .568627 RG
-.35 w
-n 290.1962 245.35 m 319.2388 245.35 l S
-.07451 .094118 .12549 rg
-BT 1 0 0 1 555.2197 246.95 Tm /F4+0 10.25 Tf 12.3 TL (2026) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 236 m
-44.35 236.7456 43.74558 237.35 43 237.35 c
-42.25442 237.35 41.65 236.7456 41.65 236 c
-41.65 235.2544 42.25442 234.65 43 234.65 c
-43.74558 234.65 44.35 235.2544 44.35 236 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 232.8 Tm /F3+0 10.55 Tf 12.66 TL (Audited 50,000 Marathi sentence-gloss pairs and found 3,200 duplicates and 2,900 label conflicts. On the original test set,) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 219.65 Tm /F3+0 10.55 Tf 12.66 TL (TF-IDF achieved 77.0% top-1 accuracy for word sense disambiguation versus 72.1% for MuRIL.) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 208.2 m
-44.35 208.9456 43.74558 209.55 43 209.55 c
-42.25442 209.55 41.65 208.9456 41.65 208.2 c
-41.65 207.4544 42.25442 206.85 43 206.85 c
-43.74558 206.85 44.35 207.4544 44.35 208.2 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 205 Tm /F3+0 10.55 Tf 12.66 TL (Built a word-in-context classifier \(76.8% accuracy, 0.836 ROC-AUC\) and a Streamlit app for batch CSV scoring.) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 181.35 Tm /F2+0 12.1 Tf 14.52 TL (Technical Skills) Tj T* ET
-.266667 .341176 .403922 RG
-.6 w
-n 36 178.35 m 576 178.35 l S
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 165.35 Tm /F2+0 10.55 Tf 12.66 TL (Languages  ) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 86.4937 165.35 Tm /F3+0 10.55 Tf 12.66 TL (Python, TypeScript, Java, C) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 151.2 Tm /F2+0 10.55 Tf 12.66 TL (AI and evaluation  ) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 117.8295 151.2 Tm /F3+0 10.55 Tf 12.66 TL (LLM APIs, prompting, structured outputs, LangGraph, RAG, ChromaDB, PyTorch, PPO, LoRA) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 137.05 Tm /F2+0 10.55 Tf 12.66 TL (Backend and data  ) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 119.04 137.05 Tm /F3+0 10.55 Tf 12.66 TL (FastAPI, Flask, Node.js, PostgreSQL, Redis, DuckDB, SQLite) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 122.9 Tm /F2+0 10.55 Tf 12.66 TL (Frontend and tools  ) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 124.0884 122.9 Tm /F3+0 10.55 Tf 12.66 TL (React, Streamlit, Docker, Git, GitHub Actions, Hugging Face) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 36 99.75 Tm /F2+0 12.1 Tf 14.52 TL (Achievements) Tj T* ET
-.266667 .341176 .403922 RG
-.6 w
-n 36 96.75 m 576 96.75 l S
-.07451 .094118 .12549 rg
-n
-44.35 86.95 m
-44.35 87.69558 43.74558 88.3 43 88.3 c
-42.25442 88.3 41.65 87.69558 41.65 86.95 c
-41.65 86.20442 42.25442 85.6 43 85.6 c
-43.74558 85.6 44.35 86.20442 44.35 86.95 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 83.75 Tm /F3+0 10.55 Tf 12.66 TL (Team lead, Coastal Carbon Compass, shortlisted for Smart India Hackathon 2025. Led development of a blockchain) Tj T* ET
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 70.6 Tm /F3+0 10.55 Tf 12.66 TL (platform for monitoring, reporting and verification of blue carbon projects.) Tj T* ET
-.07451 .094118 .12549 rg
-n
-44.35 59.15 m
-44.35 59.89558 43.74558 60.5 43 60.5 c
-42.25442 60.5 41.65 59.89558 41.65 59.15 c
-41.65 58.40442 42.25442 57.8 43 57.8 c
-43.74558 57.8 44.35 58.40442 44.35 59.15 c
-f*
-.07451 .094118 .12549 rg
-BT 1 0 0 1 53 55.95 Tm /F3+0 10.55 Tf 12.66 TL (Finalist, Meta x Scaler x PyTorch OpenEnv Hackathon and Code-A-Thon 2026, VIT Mumbai.) Tj T* ET
- 
-
-endstream
+/P 4 0 R
+>>
 endobj
 6 0 obj
 <<
-/F1 7 0 R
-/F2+0 8 0 R
-/F3+0 12 0 R
-/F4+0 16 0 R
+/Length 16699
 >>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 244.5 756 Tm
+/F2+0 20.5 Tf
+24.6 TL
+(Akhil Mahadik) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+q
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 111.8564 740 Tm
+/F3+0 10.2 Tf
+12.24 TL
+(Mumbai\054 MH) Tj
+T*
+ET
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 166.5967 740 Tm
+/F3+0 10.2 Tf
+12.24 TL
+(   \174   ) Tj
+T*
+ET
+0.070588 0.364706 0.568627 rg
+BT
+1 0 0 1 185.129 740 Tm
+/F3+0 10.2 Tf
+12.24 TL
+(akhilmahadik10b\100gmail\056com) Tj
+T*
+ET
+0.070588 0.364706 0.568627 RG
+0.35 w
+n
+185.129 738.4 m
+308.0569 738.4 l
+S
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 308.0569 740 Tm
+/F3+0 10.2 Tf
+12.24 TL
+(   \174   ) Tj
+T*
+ET
+0.070588 0.364706 0.568627 rg
+BT
+1 0 0 1 326.5893 740 Tm
+/F3+0 10.2 Tf
+12.24 TL
+(GitHub) Tj
+T*
+ET
+0.070588 0.364706 0.568627 RG
+0.35 w
+n
+326.5893 738.4 m
+355.8545 738.4 l
+S
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 355.8545 740 Tm
+/F3+0 10.2 Tf
+12.24 TL
+(   \174   ) Tj
+T*
+ET
+0.070588 0.364706 0.568627 rg
+BT
+1 0 0 1 374.3868 740 Tm
+/F3+0 10.2 Tf
+12.24 TL
+(LinkedIn) Tj
+T*
+ET
+0.070588 0.364706 0.568627 RG
+0.35 w
+n
+374.3868 738.4 m
+409.3746 738.4 l
+S
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 409.3746 740 Tm
+/F3+0 10.2 Tf
+12.24 TL
+(   \174   ) Tj
+T*
+ET
+0.070588 0.364706 0.568627 rg
+BT
+1 0 0 1 427.9069 740 Tm
+/F3+0 10.2 Tf
+12.24 TL
+(akhi499\056github\056io) Tj
+T*
+ET
+0.070588 0.364706 0.568627 RG
+0.35 w
+n
+427.9069 738.4 m
+500.1436 738.4 l
+S
+Q
+q
+.07451 .094118 .12549 rg
+BT 1 0 0 1 36 717 Tm /F2+0 12.1 Tf 14.52 TL (Professional Summary) Tj T* ET
+.266667 .341176 .403922 RG .6 w n 36 714 m 576 714 l S
+BT 1 0 0 1 36 701.0 Tm /F3+0 10.55 Tf 12.66 TL (Final-year IT student and former AI research intern at Titanium Solutions, focused on applied AI and backend systems.) Tj T* ET
+BT 1 0 0 1 36 687.85 Tm /F3+0 10.55 Tf 12.66 TL (Built an LLM gateway that enforces spending limits and a tool to analyze 392,729 FDA adverse event cases.) Tj T* ET
+BT 1 0 0 1 36 674.7 Tm /F2+0 10.55 Tf 12.66 TL (Available for an AI or software engineering internship from 10 January 2027.) Tj T* ET
+Q
+BT
+1 0 0 1 36 654 Tm
+/F2+0 12.1 Tf
+14.52 TL
+(Education) Tj
+T*
+ET
+0.266667 0.341176 0.403922 RG
+0.6 w
+n
+36 651.1291 m
+576 651.1291 l
+S
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 638.6883 Tm
+/F2+0 10.8 Tf
+12.96 TL
+(Vidyalankar Institute of Technology) Tj
+T*
+ET
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 195.4582 638.6883 Tm
+/F3+0 9.9 Tf
+11.88 TL
+(  \174  Mumbai\054 MH) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 486.9431 638.6883 Tm
+/F4+0 10.25 Tf
+12.3 TL
+(Aug 2023 \055 May 2027) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 625.147 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(B\056Tech in Information Technology  \174  Minor in Artificial Intelligence  \174  ) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 335.9384 625.147 Tm
+/F2+0 10.55 Tf
+12.66 TL
+(GPA 9\05674\05710\0560) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 603.9499 Tm
+/F2+0 12.1 Tf
+14.52 TL
+(Work Experience) Tj
+T*
+ET
+0.266667 0.341176 0.403922 RG
+0.6 w
+n
+36 601.0789 m
+576 601.0789 l
+S
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 588.6381 Tm
+/F2+0 10.8 Tf
+12.96 TL
+(AI Research Intern) Tj
+T*
+ET
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 118.5451 588.6381 Tm
+/F3+0 9.9 Tf
+11.88 TL
+(  \174  Titanium Solutions Ltd\056\054 Remote) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 491.6927 588.6381 Tm
+/F4+0 10.25 Tf
+12.3 TL
+(Dec 2025 \055 Feb 2026) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 578.1592 m
+44.35 578.8727 43.74558 579.4511 43 579.4511 c
+42.25442 579.4511 41.65 578.8727 41.65 578.1592 c
+41.65 577.4457 42.25442 576.8673 43 576.8673 c
+43.74558 576.8673 44.35 577.4457 44.35 578.1592 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 575.0968 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Benchmarked Perplexity\054 Manus and Copilot on summarizing documents and generating presentations\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 564.1394 m
+44.35 564.8529 43.74558 565.4313 43 565.4313 c
+42.25442 565.4313 41.65 564.8529 41.65 564.1394 c
+41.65 563.4259 42.25442 562.8475 43 562.8475 c
+43.74558 562.8475 44.35 563.4259 44.35 564.1394 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 561.0771 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Compared accuracy and efficiency across tools and recommended options to leadership for client deliverables\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 538.4444 Tm
+/F2+0 12.1 Tf
+14.52 TL
+(Projects) Tj
+T*
+ET
+0.266667 0.341176 0.403922 RG
+0.6 w
+n
+36 535.5735 m
+576 535.5735 l
+S
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 523.1327 Tm
+/F2+0 10.8 Tf
+12.96 TL
+(RBI Compliance Swarm) Tj
+T*
+ET
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 139.4965 523.1327 Tm
+/F3+0 9.9 Tf
+11.88 TL
+(  \174  Python\054 Mistral\054 LlamaIndex\054 ChromaDB\054 FastAPI\054 Jira) Tj
+T*
+ET
+0.070588 0.364706 0.568627 rg
+BT
+1 0 0 1 376.1282 523.1327 Tm
+/F2+0 9.9 Tf
+11.88 TL
+(GitHub) Tj
+T*
+ET
+0.070588 0.364706 0.568627 RG
+0.35 w
+n
+376.1282 521.6016 m
+405.1708 521.6016 l
+S
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 555.2197 523.1327 Tm
+/F4+0 10.25 Tf
+12.3 TL
+(2025) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 512.6538 m
+44.35 513.3673 43.74558 513.9457 43 513.9457 c
+42.25442 513.9457 41.65 513.3673 41.65 512.6538 c
+41.65 511.9403 42.25442 511.3619 43 511.3619 c
+43.74558 511.3619 44.35 511.9403 44.35 512.6538 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 509.5914 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Built a four\055agent workflow that collects RBI circulars\054 retrieves relevant passages from internal policy PDFs and checks) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 497.0071 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(for compliance gaps\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 486.0497 m
+44.35 486.7632 43.74558 487.3416 43 487.3416 c
+42.25442 487.3416 41.65 486.7632 41.65 486.0497 c
+41.65 485.3362 42.25442 484.7578 43 484.7578 c
+43.74558 484.7578 44.35 485.3362 44.35 486.0497 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 482.9873 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Prompted Mistral to return structured JSON with each gap and its source filename\056 Scored findings by risk and used the) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 470.403 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Jira API to create tickets listing affected departments\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 452.5553 Tm
+/F2+0 10.8 Tf
+12.96 TL
+(Relayguard) Tj
+T*
+ET
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 86.49844 452.5553 Tm
+/F3+0 9.9 Tf
+11.88 TL
+(  \174  Python\054 FastAPI\054 Redis\054 PostgreSQL\054 React\054 Docker) Tj
+T*
+ET
+0.070588 0.364706 0.568627 rg
+BT
+1 0 0 1 310.4022 452.5553 Tm
+/F2+0 9.9 Tf
+11.88 TL
+(GitHub) Tj
+T*
+ET
+0.070588 0.364706 0.568627 RG
+0.35 w
+n
+310.4022 451.0242 m
+339.4448 451.0242 l
+S
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 555.2197 452.5553 Tm
+/F4+0 10.25 Tf
+12.3 TL
+(2026) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 442.0764 m
+44.35 442.7899 43.74558 443.3683 43 443.3683 c
+42.25442 443.3683 41.65 442.7899 41.65 442.0764 c
+41.65 441.3628 42.25442 440.7844 43 440.7844 c
+43.74558 440.7844 44.35 441.3628 44.35 442.0764 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 439.014 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Built a self\055hosted LLM gateway that checks and reserves funds in one Redis operation\056 Added automatic model fallback) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 426.4297 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(for streaming requests and a dashboard to track token usage\054 latency and cost\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 415.4723 m
+44.35 416.1858 43.74558 416.7642 43 416.7642 c
+42.25442 416.7642 41.65 416.1858 41.65 415.4723 c
+41.65 414.7588 42.25442 414.1804 43 414.1804 c
+43.74558 414.1804 44.35 414.7588 44.35 415.4723 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 412.4099 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Tested 50 concurrent mock requests at \0440\056002 each against a \0440\05601 cap\056 Exactly 5 succeeded and 45 were blocked\056 All 50) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 399.8256 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(outcomes matched PostgreSQL logs\054 and Redis recorded \0440\05601 in spend\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 388.8682 m
+44.35 389.5817 43.74558 390.1601 43 390.1601 c
+42.25442 390.1601 41.65 389.5817 41.65 388.8682 c
+41.65 388.1547 42.25442 387.5763 43 387.5763 c
+43.74558 387.5763 44.35 388.1547 44.35 388.8682 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 385.8058 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Verified that replaying a request after a Redis restart caused no duplicate charge\056 All 43 backend tests passed\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 367.9581 Tm
+/F2+0 10.8 Tf
+12.96 TL
+(Pharmacovigilance Signal Detection Workbench) Tj
+T*
+ET
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 250.3125 367.9581 Tm
+/F3+0 9.9 Tf
+11.88 TL
+(  \174  DuckDB\054 SapBERT\054 RAG\054 FastAPI) Tj
+T*
+ET
+0.070588 0.364706 0.568627 rg
+BT
+1 0 0 1 401.4793 367.9581 Tm
+/F2+0 9.9 Tf
+11.88 TL
+(GitHub) Tj
+T*
+ET
+0.070588 0.364706 0.568627 RG
+0.35 w
+n
+401.4793 366.427 m
+430.5219 366.427 l
+S
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 555.2197 367.9581 Tm
+/F4+0 10.25 Tf
+12.3 TL
+(2026) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 357.4792 m
+44.35 358.1927 43.74558 358.7711 43 358.7711 c
+42.25442 358.7711 41.65 358.1927 41.65 357.4792 c
+41.65 356.7657 42.25442 356.1873 43 356.1873 c
+43.74558 356.1873 44.35 356.7657 44.35 357.4792 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 354.4168 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Analyzed 392\054729 FDA adverse event cases and tested 241\054675 drug\055reaction pairs\056 Verified a known safety signal for) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 341.8325 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(metformin and lactic acidosis \050reporting odds ratio of 271\0565\051\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 330.8751 m
+44.35 331.5886 43.74558 332.167 43 332.167 c
+42.25442 332.167 41.65 331.5886 41.65 330.8751 c
+41.65 330.1616 42.25442 329.5832 43 329.5832 c
+43.74558 329.5832 44.35 330.1616 44.35 330.8751 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 327.8127 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Built a RAG pipeline citing FDA labels and PubMed\056 On templated questions\054 label retrieval reached 81\0562\045 top\0551 and) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 315.2284 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(94\0566\045 top\0555 accuracy\056 Detecting insufficient evidence reached 92\0565\045 balanced accuracy\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 304.271 m
+44.35 304.9845 43.74558 305.5629 43 305.5629 c
+42.25442 305.5629 41.65 304.9845 41.65 304.271 c
+41.65 303.5575 42.25442 302.9791 43 302.9791 c
+43.74558 302.9791 44.35 303.5575 44.35 304.271 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 301.2086 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Rejected a reranker after it reduced top\0551 retrieval accuracy from 65\0561\045 to 52\0560\045 on the development set\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 283.3609 Tm
+/F2+0 10.8 Tf
+12.96 TL
+(ZombieShieldEnv) Tj
+T*
+ET
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 113.2506 283.3609 Tm
+/F3+0 9.9 Tf
+11.88 TL
+(  \174  Python\054 OpenEnv\054 Qwen2\0565\0553B\054 PPO\054 LoRA\054 Gradio\054 Docker) Tj
+T*
+ET
+0.070588 0.364706 0.568627 rg
+BT
+1 0 0 1 372.5488 283.3609 Tm
+/F2+0 9.9 Tf
+11.88 TL
+(GitHub) Tj
+T*
+ET
+0.070588 0.364706 0.568627 RG
+0.35 w
+n
+372.5488 281.8298 m
+401.5914 281.8298 l
+S
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 555.2197 283.3609 Tm
+/F4+0 10.25 Tf
+12.3 TL
+(2025) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 272.882 m
+44.35 273.5955 43.74558 274.1739 43 274.1739 c
+42.25442 274.1739 41.65 273.5955 41.65 272.882 c
+41.65 272.1685 42.25442 271.5901 43 271.5901 c
+43.74558 271.5901 44.35 272.1685 44.35 272.882 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 269.8196 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Designed a training environment for LLM agents to identify and mitigate obsolete APIs\056 Defined rewards for scanning\054) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 257.2353 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(classifying\054 testing\054 blocking and escalating issues\054 with checks against reward gaming\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 246.2779 m
+44.35 246.9914 43.74558 247.5698 43 247.5698 c
+42.25442 247.5698 41.65 246.9914 41.65 246.2779 c
+41.65 245.5644 42.25442 244.986 43 244.986 c
+43.74558 244.986 44.35 245.5644 44.35 246.2779 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 243.2156 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Fine\055tuned Qwen2\0565\0553B\055Instruct on one GPU using PPO and LoRA\056 Mean reward rose by 26 points and F1 by 0\056087 over) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 230.6312 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(the pretrained baseline\056 Deployed the demo to Hugging Face Spaces\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 212.7835 Tm
+/F2+0 10.8 Tf
+12.96 TL
+(MarathiSense) Tj
+T*
+ET
+0.219608 0.27451 0.329412 rg
+BT
+1 0 0 1 98.21602 212.7835 Tm
+/F3+0 9.9 Tf
+11.88 TL
+(  \174  Python\054 PyTorch\054 MuRIL\054 XLM\055R\054 Streamlit) Tj
+T*
+ET
+0.070588 0.364706 0.568627 rg
+BT
+1 0 0 1 290.1962 212.7835 Tm
+/F2+0 9.9 Tf
+11.88 TL
+(GitHub) Tj
+T*
+ET
+0.070588 0.364706 0.568627 RG
+0.35 w
+n
+290.1962 211.2524 m
+319.2388 211.2524 l
+S
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 555.2197 212.7835 Tm
+/F4+0 10.25 Tf
+12.3 TL
+(2026) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 202.3046 m
+44.35 203.0181 43.74558 203.5965 43 203.5965 c
+42.25442 203.5965 41.65 203.0181 41.65 202.3046 c
+41.65 201.5911 42.25442 201.0127 43 201.0127 c
+43.74558 201.0127 44.35 201.5911 44.35 202.3046 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 199.2422 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Audited 50\054000 Marathi sentence\055gloss pairs and found 3\054200 duplicates and 2\054900 label conflicts\056 On the original test set\054) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 186.6579 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(TF\055IDF achieved 77\0560\045 top\0551 accuracy for word sense disambiguation versus 72\0561\045 for MuRIL\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 175.7005 m
+44.35 176.414 43.74558 176.9924 43 176.9924 c
+42.25442 176.9924 41.65 176.414 41.65 175.7005 c
+41.65 174.987 42.25442 174.4086 43 174.4086 c
+43.74558 174.4086 44.35 174.987 44.35 175.7005 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 172.6381 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Built a word\055in\055context classifier \05076\0568\045 accuracy\054 0\056836 ROC\055AUC\051 and a Streamlit app for batch CSV scoring\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 150.0055 Tm
+/F2+0 12.1 Tf
+14.52 TL
+(Technical Skills) Tj
+T*
+ET
+0.266667 0.341176 0.403922 RG
+0.6 w
+n
+36 147.1346 m
+576 147.1346 l
+S
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 134.6938 Tm
+/F2+0 10.55 Tf
+12.66 TL
+(Languages  ) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 86.4937 134.6938 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Python\054 TypeScript\054 Java\054 C) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 121.1525 Tm
+/F2+0 10.55 Tf
+12.66 TL
+(AI and evaluation  ) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 117.8295 121.1525 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(LLM APIs\054 prompting\054 structured outputs\054 LangGraph\054 RAG\054 ChromaDB\054 PyTorch\054 PPO\054 LoRA) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 107.6112 Tm
+/F2+0 10.55 Tf
+12.66 TL
+(Backend and data  ) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 119.04 107.6112 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(FastAPI\054 Flask\054 Node\056js\054 PostgreSQL\054 Redis\054 DuckDB\054 SQLite) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 94.0699 Tm
+/F2+0 10.55 Tf
+12.66 TL
+(Frontend and tools  ) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 124.0884 94.0699 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(React\054 Streamlit\054 Docker\054 Git\054 GitHub Actions\054 Hugging Face) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 36 71.9158 Tm
+/F2+0 12.1 Tf
+14.52 TL
+(Achievements) Tj
+T*
+ET
+0.266667 0.341176 0.403922 RG
+0.6 w
+n
+36 69.0449 m
+576 69.0449 l
+S
+0.07451 0.094118 0.12549 rg
+n
+44.35 59.6664 m
+44.35 60.3799 43.74558 60.9584 43 60.9584 c
+42.25442 60.9584 41.65 60.3799 41.65 59.6664 c
+41.65 58.9529 42.25442 58.3745 43 58.3745 c
+43.74558 58.3745 44.35 58.9529 44.35 59.6664 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 56.6041 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Team lead\054 Coastal Carbon Compass\054 shortlisted for Smart India Hackathon 2025\056 Led development of a blockchain) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 44.0198 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(platform for monitoring\054 reporting and verification of blue carbon projects\056) Tj
+T*
+ET
+0.07451 0.094118 0.12549 rg
+n
+44.35 33.0623 m
+44.35 33.7758 43.74558 34.3543 43 34.3543 c
+42.25442 34.3543 41.65 33.7758 41.65 33.0623 c
+41.65 32.3488 42.25442 31.7704 43 31.7704 c
+43.74558 31.7704 44.35 32.3488 44.35 33.0623 c
+f*
+0.07451 0.094118 0.12549 rg
+BT
+1 0 0 1 53 30 Tm
+/F3+0 10.55 Tf
+12.66 TL
+(Finalist\054 Meta x Scaler x PyTorch OpenEnv Hackathon and Code\055A\055Thon 2026\054 VIT Mumbai\056) Tj
+T*
+ET
+
+endstream
 endobj
 7 0 obj
+<<
+/F1 8 0 R
+/F2+0 9 0 R
+/F3+0 13 0 R
+/F4+0 17 0 R
+>>
+endobj
+8 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -452,27 +998,27 @@ endobj
 /Type /Font
 >>
 endobj
-8 0 obj
+9 0 obj
 <<
 /BaseFont /AAAAAA+Calibri-Bold
 /FirstChar 0
-/FontDescriptor 9 0 R
+/FontDescriptor 10 0 R
 /LastChar 127
 /Name /F2+0
 /Subtype /TrueType
-/ToUnicode 11 0 R
+/ToUnicode 12 0 R
 /Type /Font
 /Widths [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 226.0742 325.6836 438.4766 498.0469 506.8359 729.0039 704.5898 233.3984 311.5234 311.5234 498.0469 498.0469 257.8125 306.1523 267.0898 429.6875 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 275.8789 275.8789 498.0469 498.0469 498.0469 463.3789 898.4375 605.957 560.5469 529.2969 630.3711 487.793 458.9844 637.207 630.8594 266.6016 331.0547 546.875 422.8516 874.0234 658.6914 676.2695 532.2266 686.0352 562.9883 472.6562 495.1172 652.832 591.3086 906.25 550.7812 519.5312 478.0273 324.707 429.6875 324.707 498.0469 498.0469 300.293 493.6523 536.6211 418.457 536.6211 503.418 316.4062 474.1211 536.6211 245.6055 255.3711 479.9805 245.6055 813.4766 536.6211 537.5977 536.6211 536.6211 355.4688 398.9258 346.6797 536.6211 473.1445 745.1172 459.4727 473.6328 397.4609 343.75 475.0977 343.75 498.0469 506.8359 ]
 >>
 endobj
-9 0 obj
+10 0 obj
 <<
 /Ascent 750
 /CapHeight 631.8359
 /Descent -250
 /Flags 262148
 /FontBBox [ -518.5547 -349.1211 1262.695 1039.062 ]
-/FontFile2 10 0 R
+/FontFile2 11 0 R
 /FontName /AAAAAA+Calibri-Bold
 /ItalicAngle 0
 /MissingWidth 506.8359
@@ -480,7 +1026,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-10 0 obj
+11 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 48992
@@ -599,7 +1145,7 @@ y
 Ú»è!?Bvø˘*‰+ê/Cæ˘"‰êœC>yÚY»A»'ëÒO@>πr‰&ë˝–?„]ƒ+›m¿£PpÄËgX˙ç(y¢óPâÀà≠ƒ•ƒ%ƒ≈ƒb3—Cl"6àë%öâ(CΩîàKà3â≈ƒ"b!qq:ssq*q1â!"»hπÅ<˘˚-»7!èAÖ<˘‰a»CêØ#–wAÆüﬁtU8⁄ÙÍ`¥ÈU…=π+á˜‰v'wÂ^9º+7u◊Í]ÎvÖßÓ:	∏b◊Æ«w˚ä‰Œ‹√;sìvŒ⁄ö2îÃ]><òõ:ú∂#È‰≤ŒSŒa'<À…:«vntC√q∑:w::aÒø∂ôÈ¨\ùÿ„‹‡Ñf·~(‡ÎEÛ…Œ‘È	;iÊ¨a37…\aÜV6ÉOö¡–23ÿe^fÜ–ÎÛ¥E	—˚sŒºƒsôŸbÜ_û4rïa#ó6c∑±œ∏ﬂ8f∑±◊Ì«∑Pã1π.QNñrOîÇÅ{B#ÅêB#nxäqwËŸ@0p(ÙlÀHp;∞Å–£˝πÅ·˛\_¥ê”Üπ¶¬ÖÖP>⁄õS£óÂ∂F/…]:|IÓ‚ËÊ‹ñ·Õπ¶ÕnıD7Â6b‰Üh6óŒÊ∫£Îsô·ıπt¥3◊âˆéË∫\˚∫‹E—d.5úÃu%Ék£â\<|nŒí¿¸≠,ÿ≥‡ôì¶^÷XiUül|¶1\ôˇÃ¸–ÓìÇıÛvœ€;/\èè?Ê6Õ›;wﬂ‹˝sè©ó_¬”*3˜ÃUˆ4Ññ5¥4<‹d√§@√Õ°˙Ωı˚Í˜◊á”ı[Î’è‘O⁄_‹?˝˛ÈMßßoùnL◊O◊·ñı3Z¶GœJ‘◊5’5◊Ö/hÆª∞.]ﬁ[l©ã.O¥‘ù∂0q·¥Ù¥≠”¬˚¶[¶ù±8qh »îPÀ‹84ydrhdr0*¡` 8è,›ú›îﬂˇ<∆1Å`Ü@v…∫É«çd÷8ækÀÅ‡5NÔü-Î78ˆöÅ‹Ê-õnØÔˇ÷Rˆ¿¨uÎ7Û˙ÍÎÆ4ÆYw†±{ìæ˘Ê∆5=ÎÏﬂ[Z‰˜Ò=Ä.=K.µÀ≤óXKπ‘BãÌ‡ØDü†cã;∂@ó%5?÷X†è%‡»&ÀŸÍ@n†ŸíÕ‚ÍRŸe…ã·«˙Ôª¸˚~Çˇóìˇˇ˛	†îE][µÖ(äujù∏U¸≥“ˇS	`
 endstream
 endobj
-11 0 obj
+12 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 673
@@ -616,27 +1162,27 @@ xúu’Àj€PÖ·πûB√ñRÏ„}K¡ri É^h˙é,ßÇX6ä3»€w//ìJ+∞˜/§ÉæŸû]ﬂ›‹ç√±ù}üˆ›}l∑√∏ô˙Á˝À‘
 ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝–˝–˝–˝–˝–˝–˝–˝–˝Áqﬁÿÿvo[®{ô¶\PßïxZ<X9√ÿømÕ√˛ÄS¯˝íî†O
 endstream
 endobj
-12 0 obj
+13 0 obj
 <<
 /BaseFont /AAAAAA+Calibri
 /FirstChar 0
-/FontDescriptor 13 0 R
+/FontDescriptor 14 0 R
 /LastChar 127
 /Name /F3+0
 /Subtype /TrueType
-/ToUnicode 15 0 R
+/ToUnicode 16 0 R
 /Type /Font
 /Widths [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 226.0742 325.6836 400.8789 498.0469 506.8359 714.8438 682.1289 220.7031 303.2227 303.2227 498.0469 498.0469 249.5117 306.1523 252.4414 386.2305 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 267.5781 267.5781 498.0469 498.0469 498.0469 463.3789 894.043 578.6133 543.9453 533.2031 615.2344 488.2812 459.4727 630.8594 623.0469 251.9531 318.8477 519.5312 420.4102 854.9805 645.5078 662.1094 516.6016 672.8516 542.9688 459.4727 487.3047 641.6016 567.3828 889.6484 519.043 487.3047 468.2617 306.6406 386.2305 306.6406 498.0469 498.0469 291.0156 479.0039 525.3906 422.8516 525.3906 497.5586 305.1758 470.7031 525.3906 229.4922 239.2578 454.5898 229.4922 798.8281 525.3906 527.3438 525.3906 525.3906 348.6328 391.1133 334.9609 525.3906 451.6602 714.8438 433.1055 452.6367 395.0195 314.4531 460.4492 314.4531 498.0469 506.8359 ]
 >>
 endobj
-13 0 obj
+14 0 obj
 <<
 /Ascent 750
 /CapHeight 631.8359
 /Descent -250
 /Flags 4
 /FontBBox [ -502.9297 -312.5 1240.234 1026.367 ]
-/FontFile2 14 0 R
+/FontFile2 15 0 R
 /FontName /AAAAAA+Calibri
 /ItalicAngle 0
 /MissingWidth 506.8359
@@ -644,7 +1190,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-14 0 obj
+15 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 56240
@@ -737,7 +1283,7 @@ R◊jæâ®;íÓ˘©3’Ï"Úm$⁄@‰°vùD4≥vjÓ&rQM'QëÉËh¢ıDÎh—kifkàV”¢WQ◊≠4–J¢4›Â4êùzi!j&
 ¯$[‡	‡q‡1‡Q‡‡a‡!‡A`? p?pp/pp7`pp'p∞∏à {Ä›¿m¿≠¿-¿Õ@pp#pp=pp-pp5pp%pp9pp)k‡‡b‡"‡B‡‡|‡W¿y¿π¿9¿/Å≥Å≥Ä3Å3Ä”Å”ÄSÅ_ ß ''ª4WŸNÅ˚/pˇÓø¿˝∏ˇ˜_‡˛‹Å˚/pˇÓø¿˝∏ˇ˜_‡˛‹Å˚/pˇE Ä>@¿¯  ‡|ÄÄ>@¿¯  ‡|ÄÄ>@¿¯  ‡|ÄÄ>@¿¯  ‡|Ä¿˝∏ˇ˜_‡Ó‹}Åª/p˜Óæ¿›∏˚w_‡Ó‹˝ˇ∂˛ôµ˛∑'3ˇ“Ç¡®¿L~eÆóˇ}…ˇ´Üj·
 endstream
 endobj
-15 0 obj
+16 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 667
@@ -747,27 +1293,27 @@ xúm’Àj€PÖ·πüB√ñÏ„}k¡“§Åz°È8≤ú
 bY»Œ oﬂΩºLrZ*∞˜/é$æŸû_ﬂ›‹˝©ôˇòÌ}wjv˝∞ù∫„·yjªÊ°{ÏáYY6€æ=]ÓŒˇÌ~3ŒÊ˘Ú˝ÀÒ‘ÌÔÜ›a∂Z5Ûüyx<M/Õª´Ûı·zÛ‘?L˝˚Ÿ¸˚¥Ì¶~x¸œ—˝Û8>u˚n85ãŸz›lª]~¸Îf¸∂ŸwÕ¸ÔÁﬂNΩå]≥<ﬂ‚⁄√∂;éõ∂õ6√c7[-Îf∑ÎY7lˇ9+Àè|Áa◊˛ﬁLógy≠≥K’À™•j≠⁄™ˆ™£ÍèU™˙™ÍœU_W}Sıó™oﬂ∫T˛R˘KÂ/ïøT˛R˘KÂ/ïøT˛R˘KÂ/ïøT˛R˘KÂ/ïIˇÚ‹ÙÁ»¶?G6˝9≤ÈœëMél˙sd”ü#õ˛ŸÙÁ»¶?G6˝9≤ÈœëMél˙sd”üc∂˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†ˇ≤!.õ ªÎÌuµœ”îªÈºœã+ß∫◊59FºÖﬂõﬁõE
 endstream
 endobj
-16 0 obj
+17 0 obj
 <<
 /BaseFont /AAAAAA+Calibri-Italic
 /FirstChar 0
-/FontDescriptor 17 0 R
+/FontDescriptor 18 0 R
 /LastChar 127
 /Name /F4+0
 /Subtype /TrueType
-/ToUnicode 19 0 R
+/ToUnicode 20 0 R
 /Type /Font
 /Widths [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 226.0742 325.6836 400.8789 498.0469 506.8359 714.8438 682.1289 220.7031 303.2227 303.2227 498.0469 498.0469 249.5117 306.1523 252.4414 387.6953 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 506.8359 267.5781 267.5781 498.0469 498.0469 498.0469 463.3789 894.043 578.6133 543.9453 522.4609 615.2344 488.2812 459.4727 630.8594 623.0469 251.9531 318.8477 519.5312 420.4102 854.9805 644.5312 654.2969 516.6016 664.0625 542.9688 452.1484 487.3047 641.6016 567.3828 890.1367 519.043 487.3047 468.2617 306.6406 384.2773 306.6406 498.0469 498.0469 291.0156 514.1602 514.1602 416.0156 514.1602 477.5391 305.1758 514.1602 514.1602 229.4922 239.2578 454.5898 229.4922 791.0156 514.1602 513.1836 514.1602 514.1602 342.7734 389.1602 334.9609 514.1602 445.8008 714.8438 433.1055 447.2656 395.0195 314.4531 460.4492 314.4531 498.0469 506.8359 ]
 >>
 endobj
-17 0 obj
+18 0 obj
 <<
 /Ascent 750
 /CapHeight 633.3008
 /Descent -250
 /Flags 68
 /FontBBox [ -724.6094 -275.8789 1259.766 1026.367 ]
-/FontFile2 18 0 R
+/FontFile2 19 0 R
 /FontName /AAAAAA+Calibri-Italic
 /ItalicAngle -11
 /MissingWidth 506.8359
@@ -775,7 +1321,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-18 0 obj
+19 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 52568
@@ -856,7 +1402,7 @@ tΩu–±*úÜ©‚¢’0ï€üVxçﬁ2Ê¨Õ1§ùzàfÇÎ‹>ô]`ÕÓ®À6ì¬›Gí(èﬂƒWím{∆÷˘I¡ÒT¯®á…s?
 Ùm†GtG¨ˇ¨ãZˇI∑¡˙-¿áu6Î?B€7°¸›º’±¸êÓ∞ıA]ƒ˙ÄnŒ˙–søn≥ı>†{Å˛^{ôıî6i˝∫6e˝ö6m˝*–WÄÓÅ∫xxN }Ën†/}h	Ë@ü◊\eΩKsÖıNÕ¢ı¿œiÆ¥~VsÃ˙hˇ4–ßÄé}Ë@∑}Ëc@∑i6ZˇË£•wZˇ∂Ùs÷[?Ùa†[Än.ù≥~®ÙZÎK?f˝@ÈÌ÷˜ó~“z¥ﬂtùbùıΩäÎ{∏ÎµÅkÔ^∫&pu‡X‡™•cÕ1NsÃ|l‰ÿªé-{˙ò£B]ze‡ä¿ªñÆ,ó/-ÓÂˇäÃ78vé.e Le&ùQºí·ñ2‹@Ü€î·xí1dÑåBõ$©•dÄ$«ì◊$O$ï;N$üIÚ$…ïûZ~Ëû§πa–Òæ§Œ0xY H,≈±ô˘¿aP0“3ò[öÃÙÑ‚R8†∑á˘Pœt ÿsi‡Pœ%ÅÉKó.Ó9∏hÈ@@†˝ ØùÍŸÿC˜ˆ¯Å%`≤g"‡[öx{<¥èıåFóF{zÜÓ•·¿Pœ`¿~ ÉE∞(Tèî"fÆoìŸa~∆¸≤YIÃ'Ãô˙:kﬂ™ØÂ˙Ωµ\ºˆÍ⁄‘*Ù5ßkxGM´mP_}∫˙g’ø´V’≠ˆAb2òì¢äöiÛ2Ï@‹‹≈Ã∂öö÷Í´8}ïµäw˝Æäªû(8Å„g PœW∏*Î†‚~é~RE8ÓÉ'˝ìmm#ßäñ}#'ä«/:¡›pb›$}uL8°æ·	∏hˇIé{ˇ˝∆ˇâ ëâXøÓ¶õNö∏>Rﬂ7r¢~rø§8~ºæoj‰ƒ5¥Ïp∞Ú2-`ô"¨r“D˙¶⁄¶2©∂˝é›≈§¸ôÚóÀUNxΩû”ÎóıºCÊËÀ¨e<}Y.S8 6o‘Î¨:ûæ,Î&áZ®≈Õ⁄qˇ†^c’Å^çW√;4Ω˝ÉÕ∆MÉÖñ≥€“·Â`*›∆˛AÌ‡ó°ı6⁄Lˇ•“PßøV'm?t8˝IÂ7ePË°¸§≥çÈ∂ˇü?‹ˇ¥ˇÀj$ˇ8?Ë
 endstream
 endobj
-19 0 obj
+20 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 673
@@ -866,20 +1412,6 @@ xúu’Àj€PÖ·πüB√ñRÏ„}K¡“§z°È8≤ú
 bŸ»Œ oﬂΩºLr(≠¿ﬁøê˙f{z≥∫]˝©ô˛˜Ì}wj∂˝∞ª„˛ylªÊ°{ÏáIô7õæ=]ÓŒˇÌn}òLÛ˝ÀÒ‘ÌV√v?Y,öÈœ|x<ç/ÕªÎÛı·f˝‘?å˝«’)£}?ô~7›ÿèˇ„˛˘pxÍv›pjfìÂ≤Ÿt€¸‘◊ı·€z◊5”{{È◊À°kÊÁ˚Bqªﬂt«√∫Ì∆ıÿM≥Ÿ≤Yƒ›r“õøûï˘œ<l€ﬂÎÒÚÓ,Øev©z^µT≠U[’^uT}Uıß™Ø´˛\ıM’∑U©˙Ó≠KÂ/ïøT˛R˘KÂ/ïøT˛R˘KÂ/ïøT˛R˘KÂ/ïøT˛R˘ÁÙœœMél˙sd”ü#õ˛ŸÙÁ»¶?G6˝9≤ÈœëMél˙sd”ü#õ˛ŸÙÁ»¶?G6˝9&°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙/‚≤	∞+∞Û^˜P˚<éπ¢ŒãÒºx∞r˙°{›ùá˝ß˚∑⁄¢Œ
 endstream
 endobj
-20 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 427.90693 729 500.143647 741.2 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057akhi499\056github\056io\057)
->>
-/P 4 0 R
->>
-endobj
 xref
 0 21
 0000000000 65535 f 
@@ -887,22 +1419,22 @@ xref
 0000000121 00000 n 
 0000000180 00000 n 
 0000000229 00000 n 
-0000001971 00000 n 
-0000016667 00000 n 
-0000016736 00000 n 
-0000016843 00000 n 
-0000017929 00000 n 
-0000018182 00000 n 
-0000042555 00000 n 
-0000043305 00000 n 
-0000044402 00000 n 
-0000044642 00000 n 
-0000073112 00000 n 
-0000073856 00000 n 
-0000074960 00000 n 
-0000075213 00000 n 
-0000101940 00000 n 
-0000102690 00000 n 
+0000002018 00000 n 
+0000002218 00000 n 
+0000018970 00000 n 
+0000019039 00000 n 
+0000019146 00000 n 
+0000020233 00000 n 
+0000020487 00000 n 
+0000044860 00000 n 
+0000045610 00000 n 
+0000046707 00000 n 
+0000046947 00000 n 
+0000075417 00000 n 
+0000076161 00000 n 
+0000077265 00000 n 
+0000077518 00000 n 
+0000104245 00000 n 
 trailer
 <<
 /Size 21
@@ -910,5 +1442,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-102891
+104995
 %%EOF
